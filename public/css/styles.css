@@ -1,0 +1,30 @@
+# login {
+    background: linear-gradient(120deg, #804cd3 50%, #ffffff 50%) no-repeat fixed;
+}
+
+.text-login {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.coins{
+    position: absolute;
+    bottom: 100px;
+}
+
+.botton-login {
+    border-radius: 10px;
+    background-color: blue;
+    color: #ffffff;
+    width: 50%;
+}
+
+.link-defaut {
+    color: #804cd3;
+    cursor: pointer;
+}
+
+.link-defaut:hover {
+    color: #804cd3;
+}

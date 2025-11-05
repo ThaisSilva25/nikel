@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikel - Login Modal</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f4f4f4;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .modal-dialog {
+      max-width: 900px;
+    }
+
+    .modal-content {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .split-container {
+      display: flex;
+      min-height: 100%;
+    }
+
+    /* Lado esquerdo */
+    .left-side {
+      background-color: #4A73E8;
+      color: #fff;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      text-align: left;
+    }
+
+    .left-side p {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin: 0.5rem 0;
+    }
+
+    .left-side img {
+      max-width: 220px;
+      margin-top: 2rem;
+    }
+
+    /* Lado direito */
+    .right-side {
+      flex: 1;
+      background-color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem 3rem;
+    }
+
+    .logo {
+      max-width: 160px;
+      margin-bottom: 2rem;
+    }
+
+    form {
+      width: 100%;
+      max-width: 360px;
+      text-align: left;
+    }
+
+    .btn-login {
+      background-color: #4B0082;
+      color: white;
+      width: 100%;
+      border: none;
+      border-radius: 6px;
+      padding: 0.6rem 0;
+      margin-top: 1rem;
+      font-weight: 500;
+    }
+
+    .btn-login:hover {
+      background-color: #370063;
+    }
+
+    .create-account {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .create-account a {
+      color: #4B0082;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .create-account a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    footer img {
+      height: 35px;
+      margin: 0 10px;
+    }
+
+    @media (max-width: 768px) {
+      .split-container {
+        flex-direction: column;
+      }
+
+      .left-side {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Modal -->
+  <div class="modal fade show" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-modal="true" style="display: block;">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="split-container">
+          <!-- Lado Esquerdo -->
+          <div class="left-side">
+            <div>
+              <p>Organize suas finanças de uma forma fácil.</p>
+              <p>Controle seu dinheiro e investimentos.</p>
+              <p>Economize e atinja seus objetivos.</p>
+            </div>
+            <div>
+              <img src="./assets/pocket.png" alt="Imagem de bolso">
+              <img src="./assets/coins.png" alt="Imagem de moedas">
+            </div>
+          </div>
+
+          <!-- Lado Direito -->
+          <div class="right-side">
+            <img src="./assets/nikel-logo.png" alt="Logo Nikel" class="logo">
+
+            <form>
+              <div class="mb-3">
+                <label for="email" class="form-label">E-mail</label>
+                <input type="email" class="form-control" id="email" placeholder="exemplo@email.com" required>
+                <div id="emailHelp" class="form-text">Utilize seu e-mail para realizar o login.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="password" class="form-label">Senha</label>
+                <input type="password" class="form-control" id="password" placeholder="Digite sua senha" required>
+              </div>
+
+              <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="stayLogged">
+                <label class="form-check-label" for="stayLogged">Permanecer conectado.</label>
+              </div>
+
+              <button type="submit" class="btn btn-login">Entrar</button>
+
+              <div class="create-account">
+                Ainda não tem conta? <a href="#">Criar conta</a>.
+              </div>
+            </form>
+
+            <footer>
+              <img src="./assets/codai-logo.png" alt="Logo Codai">
+              <img src="./assets/growdev-logo.png" alt="Logo Growdev">
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script para abrir o modal automaticamente -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const modal = new bootstrap.Modal(document.getElementById('loginModal'));
+      modal.show();
+    });
+  </script>
+  <script src="./js/index.js"></script>
+</body>
+</html>
